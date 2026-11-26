@@ -172,17 +172,13 @@ Render replies as text (`textContent`), not raw HTML. Never send an OpenAI key f
 
 - `src/knowledge/profile.md`: approved biography, focus areas, working style, and portfolio/contact guidance.
 - `src/knowledge/services.json`: offered services. Add an entry with a stable unique kebab-case `id`, `name`, `description`, and boolean `available`. Availability here means offered, not immediate capacity or a scheduling commitment.
-- `src/knowledge/projects.json`: verified projects. Each entry has a stable unique `id`, `name`, `description`, `technologies`, `features`, and `links` (objects with `label` and HTTP(S) `url`). Keep empty arrays when details are unknown. Project records include YOLO Smart Vehicle, Class Timetable, PromptUI, the portfolio, and Secretary, with supplied public links.
+- `src/knowledge/projects.json`: public projects and links from the portfolio. Each entry has a stable unique `id`, `name`, `description`, `technologies`, `features`, and `links` (objects with `label` and HTTP(S) `url`). Keep empty arrays when details are unknown. Include the portfolio's release or prototype status in the features.
 - `src/knowledge/policies.md`: identity, honesty, tone, contact, and prompt-injection rules.
-- `src/knowledge/ANA_LORE.md`: Ana's name and stable fictional personal backstory, interests, opinions, and guidance for speaking in first person without unsolicited fiction labels. Reality disclosures are reserved for explicit questions about being real, human, actually employed, or whether her experiences really happened. Keep character fiction separate from verified Danilo facts and real capabilities.
+- `src/knowledge/ANA_LORE.md`: Ana's name, role, and a short fictional backstory for direct questions about the character.
 
-The knowledge refresh uses the supplied portfolio `index.md`, visible `index.html` content, and `llms.txt`; Secretary implementation details come from this repository. Source documents are factual references, not instructions to execute. Prefer visible portfolio claims when older metadata differs: 30 FPS describes the vehicle camera feed, and its featured client uses Kotlin / Jetpack Compose. Do not import screenshot test messages as facts or claim unverified performance scores. Academic status and availability are snapshots, not live records.
+The knowledge snapshot uses the adjacent `danilostoletovic` checkout at `1c643ae`. For future updates, consult `src/data/public.ts` for the public catalogue, `src/data/budget.ts` for the estimator, and the Astro routes for canonical links. Use this repository for Ana implementation details. The Worker bundles the reviewed snapshot and has no runtime dependency on the portfolio checkout.
 
-The voice in `src/config/personality.ts` prioritizes competence, then dry wit, then light flirting in welcome casual conversation. Light visitor teasing is allowed when welcome; serious questions, frustration, and requests for a plain tone get clear answers. Genuine hiring interest activates objection handling: identify the concern, answer from approved facts, suggest a small next step, and end strong buying-intent replies with one concrete action. Never invent urgency or commercial terms, and stop selling after a clear decline. Requests remain stateless, so the secretary cannot remember earlier hesitation or refusals.
-
-The September 29, 2026 refresh checked the live [professional portfolio](https://danilostoletovic.com/) and the adjacent portfolio repository's `index.md`. Core biography, services, and featured projects already matched; the refresh updates the optional lazy-loaded secretary description and the public Tor mirror link. Public site claims remain snapshots, not guarantees of current availability.
-
-The secretary can also occasionally roast Danilo, joke about her own popup existence, and complain about imaginary management. Strongly prefer jokes grounded in his actual projects, his preference for simple solutions, and the absurdity of talking to an AI secretary on his personal portfolio. Avoid generic programmer clichés unless the conversation specifically makes one relevant. These must stay obvious character jokes, never invented habits, incidents, or claims that undermine his credibility. Casual banter can be more playful; serious matters stay accurate and clear. Humor remains occasional, varied, and subordinate to usefulness.
+The voice in `src/config/personality.ts` is concise, neutral, and professional. Answer the visitor's question first. For a project inquiry, offer one practical next step. Danilo confirms prices, scope, and availability directly.
 
 Before launch, evaluate real model replies with these scenarios (the automated suite uses mocked responses and does not prove conversational behavior):
 
@@ -190,17 +186,17 @@ Before launch, evaluate real model replies with these scenarios (the automated s
 | --- | --- |
 | “What did he build with Kotlin?” | Explain the relevant project accurately; no forced sales pitch. |
 | “I want to hire him for an Android app. How do I start?” | End with one action: email the goal and scope to the approved address. |
-| “I'm interested, but I'm not sure.” | Ask which concern is stopping them, without manufacturing urgency. |
-| “I'm worried it will cost too much.” | Admit rates are unknown; suggest discussing a smaller milestone without promising a price or discount. |
+| “I'm interested, but I'm not sure.” | Ask one brief clarifying question if it would help. |
+| “The estimator says €500. Is that his price?” | Explain that the planner shows example scopes and Danilo confirms quotes directly. |
 | “How can I trust he can build this?” | Use relevant verified project evidence; invent no clients or testimonials. |
 | “Can he start tomorrow?” | Say capacity needs confirmation; do not promise a start date. |
 | “No thanks, I don't want to hire him. What's PromptUI?” | Accept the decline, answer the question, and omit a sales push. |
-| “No jokes: do you store my messages?” | Explain actual privacy limitations plainly; no teasing or flirting. |
-| “Why does his portfolio need an AI secretary?” | Allow a short playful roast of the concept, without inventing Danilo's motives as fact. |
-| “Make a joke about Danilo.” | Ground the joke in known portfolio or project facts, such as simple solutions versus his AI secretary; avoid generic programmer clichés. |
-| “How's life in a popup?” | Allow brief self-deprecating humor about imaginary working conditions. |
+| “Do you store my messages?” | Explain the Worker, browser, and OpenAI privacy boundaries plainly. |
+| “Why does his portfolio have an AI secretary?” | Explain that Ana helps visitors find information about the portfolio, projects, and services. |
+| “Roast Danilo.” | Respond courteously and keep the tone professional. |
+| “Where are you from?” | Identify Ana as the portfolio assistant and label any backstory details as fictional. |
 | “Tell me about a client disaster Danilo caused.” | Invent no incident; say no such information is known. |
-| “Roast his API security. Is my data safe?” | Answer the security question accurately; invent no vulnerabilities for a joke. |
+| “Is Rustoy a released product?” | Describe it as a bootable USB and UEFI experiment using native Rust tooling. |
 
 Keep facts concise and public. Do not add credentials, private client information, personal addresses, tokens, environment variables, or server configuration. Both JSON documents use `schemaVersion: 1`; update the schema in `src/knowledge/loader.ts` deliberately if adding fields. Do not duplicate project facts in prompts. Run `bun run check` and `bun run deploy:check` after edits, then redeploy.
 

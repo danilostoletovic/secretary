@@ -3,43 +3,296 @@
   "projects": [
     {
       "id": "smartvehicle",
-      "name": "YOLO Smart Vehicle",
-      "description": "Smart Vehicle (originally Pametno Vozilo) is an open-source educational and research Edge AI robotics platform powered by Raspberry Pi 5, with on-vehicle YOLO vision and a native Android teleoperation client. Teleoperation and on-device vision are the foundation; more advanced autonomy is on the roadmap.",
-      "technologies": ["Python", "Raspberry Pi 5", "YOLO", "Kotlin", "Jetpack Compose", "Docker", "Google ML Kit OCR", "OpenCV", "ONNX Runtime", "TensorFlow Lite", "Bash"],
-      "features": ["Raspberry Pi 5 with 8GB RAM, Pi Camera Module v2, Mecanum wheels, L298N motor drivers, and XL4015 step-down power converter","Separate camera processing, inference, and motor control using multithreaded pipelines and Docker services","Native Android client with live video, drive controls, telemetry, and Google ML Kit text recognition; YOLO detection runs on the Pi","Smart Network monitors connectivity and provides a fallback local hotspot when external Wi-Fi drops","Model Pipeline optimizes, quantizes, and exports YOLO models for TFLite and ONNX","4th place and Special Award at the 10th Galaksija Cup National STEM Championship","MIT-licensed project created by Danilo Stoletović at ETŠ Nikola Tesla in Niš; mentor Predrag Šubarević, former mentor Dejan Batanjac","LiDAR and SLAM, accessible programming tools, and clearer replication guides are planned directions, not shipped capabilities"],
-      "links": [{"label":"Project","url":"https://smartvehicle.dev/"},{"label":"Android source","url":"https://github.com/smartvehiclelab/android-client"},{"label":"GitHub organization","url":"https://github.com/smartvehiclelab"},{"label":"RPi Server","url":"https://github.com/smartvehiclelab/rpi-server"},{"label":"Smart Network","url":"https://github.com/smartvehiclelab/smart-network"},{"label":"Model Pipeline","url":"https://github.com/smartvehiclelab/model-pipeline"},{"label":"Web Dashboard","url":"https://github.com/smartvehiclelab/web-dashboard"},{"label":"Landing page source","url":"https://github.com/smartvehiclelab/landing-page"},{"label":"Case study","url":"https://danilostoletovic.com/case-studies/smart-vehicle/"}]
+      "name": "SmartVehicle",
+      "description": "A Raspberry Pi vehicle with on-device object detection, live video, and a native Android control station.",
+      "technologies": [
+        "Raspberry Pi 5",
+        "Python",
+        "YOLO",
+        "Kotlin",
+        "Docker"
+      ],
+      "features": [
+        "Prototype.",
+        "Built the vehicle software and the native Android operator interface, with live video, drive controls, telemetry, and local OCR.",
+        "Separate paths for camera capture, YOLO inference, and motor control keep vision off the operator control path. A connectivity watchdog can provide a fallback hotspot.",
+        "The prototype combines teleoperation and on-device detection and received a special award at the 2026 Galaksija Cup."
+      ],
+      "links": [
+        {
+          "label": "Portfolio project page",
+          "url": "https://danilostoletovic.com/side-projects/smart-vehicle/"
+        },
+        {
+          "label": "Case study",
+          "url": "https://danilostoletovic.com/case/smart-vehicle/"
+        },
+        {
+          "label": "Project website",
+          "url": "https://smartvehicle.dev/"
+        },
+        {
+          "label": "Android control station",
+          "url": "https://github.com/smartvehiclelab/android-client"
+        },
+        {
+          "label": "All repositories",
+          "url": "https://github.com/smartvehiclelab"
+        }
+      ]
+    },
+    {
+      "id": "autodark",
+      "name": "AutoDark",
+      "description": "A Windows utility that switches between light and dark themes around local sunrise and sunset.",
+      "technologies": [
+        "C#",
+        ".NET",
+        "Windows"
+      ],
+      "features": [
+        "Released.",
+        "Developed the utility and prepared its Microsoft Store release."
+      ],
+      "links": [
+        {
+          "label": "Portfolio project page",
+          "url": "https://danilostoletovic.com/side-projects/autodark/"
+        },
+        {
+          "label": "Microsoft Store",
+          "url": "https://apps.microsoft.com/detail/9PMGPB2JQQWT"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/danilostoletovic/AutoDark"
+        }
+      ]
+    },
+    {
+      "id": "autobright",
+      "name": "AutoBright",
+      "description": "A Windows 11 utility that uses the camera to adjust laptop display brightness. Image processing runs on the device.",
+      "technologies": [
+        "C#",
+        ".NET",
+        "WinForms",
+        "Windows"
+      ],
+      "features": [
+        "Released.",
+        "Developed the application, camera processing, and Windows packaging."
+      ],
+      "links": [
+        {
+          "label": "Portfolio project page",
+          "url": "https://danilostoletovic.com/side-projects/autobright/"
+        },
+        {
+          "label": "Microsoft Store",
+          "url": "https://apps.microsoft.com/detail/9NK5LM17C8ZM"
+        },
+        {
+          "label": "GitHub Releases",
+          "url": "https://github.com/danilostoletovic/AutoBright/releases"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/danilostoletovic/AutoBright"
+        }
+      ]
     },
     {
       "id": "class-timetable",
       "name": "Class Timetable",
-      "description": "Open-source cross-platform scheduling app for students and educators.",
-      "technologies": ["Flutter", "Dart", "Material 3"],
-      "features": ["Academic scheduling across platforms", "One to eight week rotations anchored to a reference start date", "Subject colors, room, teacher, notes, ongoing-class highlighting and local reminders", "JSON backup and restore via files or clipboard; manual transfer rather than cloud sync"],
-      "links": [{ "label": "Source", "url": "https://github.com/danilostoletovic/class-timetable" }, {"label":"Case study","url":"https://danilostoletovic.com/case-studies/class-timetable/"}]
+      "description": "An open-source scheduling app for rotating school timetables, with local reminders and JSON backup.",
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Material 3"
+      ],
+      "features": [
+        "Released.",
+        "Schedules repeat on a configurable multiweek cycle anchored to a reference date.",
+        "Highlights the current class and stores subjects, notes, and reminder settings locally. Supports portable JSON import and export.",
+        "Danilo designed the app and its Android, Windows, and browser release workflows."
+      ],
+      "links": [
+        {
+          "label": "Portfolio project page",
+          "url": "https://danilostoletovic.com/side-projects/class-timetable/"
+        },
+        {
+          "label": "Case study",
+          "url": "https://danilostoletovic.com/case/class-timetable/"
+        },
+        {
+          "label": "Try the web app",
+          "url": "https://danilostoletovic.github.io/class-timetable/"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/danilostoletovic/class-timetable"
+        },
+        {
+          "label": "GitHub Releases",
+          "url": "https://github.com/danilostoletovic/class-timetable/releases"
+        }
+      ]
+    },
+    {
+      "id": "cutwise",
+      "name": "Cutwise",
+      "description": "A local-first video editor with timeline edits and browser-side MP4 export.",
+      "technologies": [
+        "TypeScript",
+        "React",
+        "FFmpeg.wasm"
+      ],
+      "features": [
+        "Alpha.",
+        "Danilo developed the editor interface and export workflow."
+      ],
+      "links": [
+        {
+          "label": "Portfolio project page",
+          "url": "https://danilostoletovic.com/side-projects/cutwise/"
+        },
+        {
+          "label": "Browser preview",
+          "url": "https://danilostoletovic.github.io/cutwise/"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/danilostoletovic/cutwise"
+        }
+      ]
+    },
+    {
+      "id": "secretary",
+      "name": "Ana, AI Secretary",
+      "description": "A public portfolio assistant built around an approved knowledge base and a streaming Cloudflare Worker.",
+      "technologies": [
+        "TypeScript",
+        "Cloudflare Workers",
+        "Streaming"
+      ],
+      "features": [
+        "Open-source project.",
+        "Answers questions about the portfolio, services, and relevant project experience using approved public knowledge.",
+        "A Cloudflare Worker validates and rate-limits requests, passes bounded context to the OpenAI Responses API, and streams the reply. Credentials stay on the server.",
+        "The website remains usable independently of the assistant."
+      ],
+      "links": [
+        {
+          "label": "Portfolio project page",
+          "url": "https://danilostoletovic.com/side-projects/secretary/"
+        },
+        {
+          "label": "Case study",
+          "url": "https://danilostoletovic.com/case/secretary/"
+        },
+        {
+          "label": "Ask Ana",
+          "url": "https://danilostoletovic.com/commerce/#ana"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/danilostoletovic/secretary"
+        }
+      ]
+    },
+    {
+      "id": "rustoy",
+      "name": "Rustoy",
+      "description": "A bootable USB and UEFI engineering project that explores native Rust tooling.",
+      "technologies": [
+        "Rust",
+        "UEFI",
+        "QEMU"
+      ],
+      "features": [
+        "Experiment.",
+        "Danilo developed the Rust host and boot components."
+      ],
+      "links": [
+        {
+          "label": "Portfolio project page",
+          "url": "https://danilostoletovic.com/side-projects/rustoy/"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/danilostoletovic/Rustoy"
+        }
+      ]
     },
     {
       "id": "promptui",
       "name": "PromptUI",
-      "description": "Experimental local single-user AI workspace that streams interactive task-shaped interfaces with OpenUI.",
-      "technologies": ["TypeScript", "React", "OpenUI", "Bun", "OpenAI"],
-      "features": ["Streamed tables, charts, forms, and steps with conversational follow-ups", "Source inspection, cancellation, text fallback and interface repair", "Explicit offline demo; session-only chat history; no external tool execution", "In beta"],
-      "links": [{ "label": "Source", "url": "https://github.com/danilostoletovic/PromptUI" }, {"label":"Case study","url":"https://danilostoletovic.com/case-studies/promptui/"}]
+      "description": "An experimental workspace for AI responses that render as interface elements such as charts, forms, and tables.",
+      "technologies": [
+        "TypeScript",
+        "React",
+        "Bun",
+        "OpenUI"
+      ],
+      "features": [
+        "Experiment.",
+        "The React workspace renders streamed OpenUI output and supports follow-up edits. The Bun gateway is separate.",
+        "The prototype has an offline demo and makes partial or failed generations visible for review and retry."
+      ],
+      "links": [
+        {
+          "label": "Portfolio project page",
+          "url": "https://danilostoletovic.com/side-projects/promptui/"
+        },
+        {
+          "label": "Case study",
+          "url": "https://danilostoletovic.com/case/promptui/"
+        },
+        {
+          "label": "Public demo",
+          "url": "https://danilostoletovic.github.io/PromptUI/"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/danilostoletovic/PromptUI"
+        }
+      ]
     },
     {
       "id": "portfolio",
-      "name": "Personal Portfolio",
-      "description": "Personal website built with semantic HTML and vanilla CSS, plus a small launcher and optional lazy-loaded AI secretary. Portfolio content remains readable without JavaScript.",
-      "technologies": ["HTML", "CSS", "JavaScript", "Cloudflare Pages", "Tor"],
-      "features": ["Public-web deployment and separately hosted Tor mirror","Static English and Serbian pages, Markdown portfolio and public discovery resources","Responsive light/dark themes and optional progressive project inspection","Five-project archive with engineering decisions, roles and evidence","Website, app, AI and infrastructure service paths; buyer FAQ and direct contact","Portfolio remains readable without JavaScript; Ana uses a separate Worker, not duplicated AI logic"],
-      "links": [{"label":"Website","url":"https://danilostoletovic.com/"},{"label":"Case study","url":"https://danilostoletovic.com/case-studies/portfolio/"},{"label":"Source","url":"https://github.com/danilostoletovic/portfolio"},{"label":"Onion mirror (requires Tor)","url":"http://fpd6sl67nm2xkxcwk3xf6awln77a5t2v7qktnknm24eecpgwaznecgad.onion/"}]
-    },
-    {
-      "id": "secretary",
-      "name": "Secretary",
-      "description": "AI assistant integrated with Danilo's portfolio that helps visitors understand his projects, services, technical experience, and whether his skills may fit their project.",
-      "technologies": ["TypeScript", "Cloudflare Workers", "OpenAI Responses API", "Bun", "Zod"],
-      "features": ["Portfolio questions and potential-client guidance","Server-side curated public knowledge","Stateless server; each request can supply optional bounded conversation history, and the browser keeps session history"],
-      "links": [{"label":"Portfolio","url":"https://danilostoletovic.com/"},{"label":"Case study","url":"https://danilostoletovic.com/case-studies/secretary/"}]
+      "name": "Danilostoletovic.com",
+      "description": "A static-first professional site and public catalogue built with Astro.",
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "Cloudflare",
+        "MCP"
+      ],
+      "features": [
+        "Open-source project.",
+        "Astro generates pages, a CV, Markdown, and JSON-LD from a typed public catalogue. Public MCP and chat run on isolated routes.",
+        "Build-time validation checks catalogue relationships. Navigation and contact work independently of the assistant."
+      ],
+      "links": [
+        {
+          "label": "Portfolio project page",
+          "url": "https://danilostoletovic.com/side-projects/portfolio/"
+        },
+        {
+          "label": "Case study",
+          "url": "https://danilostoletovic.com/case/portfolio/"
+        },
+        {
+          "label": "Website",
+          "url": "https://danilostoletovic.com"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/danilostoletovic/danilostoletovic"
+        }
+      ]
     }
   ]
 }

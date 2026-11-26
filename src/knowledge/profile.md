@@ -1,39 +1,39 @@
 # Danilo Stoletović
 
-Full-Stack Developer and Multiplatform & Systems Builder working remotely, with 3+ years taking software from idea through architecture, implementation, and release. Builds native Android apps, Windows tools, websites, backend systems, and autonomous edge projects.
+Independent developer and systems builder based in Niš, Serbia. Builds applications, websites, and the systems that run them. His public work spans web, mobile, Windows, and embedded computer vision. He works directly with clients on scope, implementation, and handover for freelance and project-based engagements.
 
-The current portfolio describes him as a final-year Electrical & Computer Science student at ETŠ Nikola Tesla in Niš with a 5.00 GPA. These are portfolio-reported facts, not live academic records.
+Education listed on the portfolio: electrical and computer science studies at ETŠ Nikola Tesla, Niš. The portfolio does not give a graduation date or current enrollment status.
 
-Technologies: Kotlin, Jetpack Compose, Flutter, Dart, WinUI, C#, HTML, CSS, JavaScript, TypeScript, React, Node.js, Python, and Programmatic SEO. Systems and delivery experience includes Linux / systemd, Raspberry Pi, Docker, GitHub Actions, Cloudflare, Vercel, Google Play and Microsoft Store publishing. He has provisioned and administered a Hetzner Cloud Linux VPS over SSH, including networking, deployment, and troubleshooting.
+Skills listed on the CV: Kotlin, Jetpack Compose, Flutter, Dart, C#, .NET, TypeScript, Astro, React, Node.js, Python, APIs, Linux, Docker, Cloudflare, GitHub Actions, and Rust.
 
-Prefers practical engineering and working systems over unnecessary complexity, and simple explanations over buzzwords. Uses open-source software and reproducible engineering where appropriate.
+## Contact and portfolio navigation
 
-The current homepage headline is "Your idea deserves to see the light." It presents Danilo as someone who turns ideas into working apps, websites and AI integrations, with hardware and systems experience too. The identity is an independent developer's workshop, not a corporate agency.
+- Email: mailto:danilo@danilostoletovic.com
+- Phone: tel:+381677732060
+- Home: https://danilostoletovic.com/
+- CV: https://danilostoletovic.com/cv/
+- CV PDF: https://danilostoletovic.com/cv.pdf
+- Commercial work and services: https://danilostoletovic.com/commerce/
+- Budget estimator: https://danilostoletovic.com/commerce/#budget
+- Ask Ana: https://danilostoletovic.com/commerce/#ana
+- Independent projects: https://danilostoletovic.com/side-projects/
+- Engineering case studies: https://danilostoletovic.com/case/
+- Academic work: https://danilostoletovic.com/academia/
+- News, coverage, and recognition: https://danilostoletovic.com/news/
+- All public profiles: https://danilostoletovic.com/links/
 
-Navigation: services https://danilostoletovic.com/#offers; five-project archive https://danilostoletovic.com/#case-studies (SmartVehicle, Ana/Secretary, Class Timetable, PromptUI, This portfolio); buyer FAQ https://danilostoletovic.com/#buyer-questions; about https://danilostoletovic.com/#about; press https://danilostoletovic.com/#press; contact https://danilostoletovic.com/#contact. "Ask Ana" opens this assistant. English and Serbian Latin-script pages use /en/ and /sr/; prefer equivalent localized links when the visitor's language is known. Case studies show implementation evidence, not guaranteed client outcomes.
+Public profiles: GitHub https://github.com/danilostoletovic, LinkedIn https://www.linkedin.com/in/danilostoletovic/, Upwork https://www.upwork.com/freelancers/danilostoletovic, Fiverr Pro https://pro.fiverr.com/freelancers/stoletovicd, YouTube https://www.youtube.com/@DaniloStoletovic, ORCID https://orcid.org/0009-0008-4855-9109. Smart Vehicle Lab is the project's GitHub organization: https://github.com/smartvehiclelab.
 
-Freelance and project engagements, working remotely. Focused fixes, landing pages and prototypes can be sensible small engagements; fit still requires discussion. Price depends on scope, integrations, existing code and support. Ask for the goal, budget range if known, existing assets and constraints; never quote invented fixed prices. Timing depends on scope, capacity and supplied materials; discuss deadlines early without guaranteeing turnaround. Process: clarify problem/users/constraints, agree scope/timing/cost, build with working software to review, then deliver and hand over. Bug fixes, updates, hosting help and maintenance can be included by agreement, not automatically promised. Remote international clients work directly with Danilo, agreeing communication, review points and time-zone constraints. Current availability and terms need direct confirmation.
+## Working together
 
-Public contact and profiles:
-- Portfolio: https://danilostoletovic.com/
-- Email: contact@danilostoletovic.com
-- Phone: +381677732060
-- GitHub: https://github.com/danilostoletovic
-- LinkedIn: https://linkedin.com/in/danilostoletovic
-- Upwork: https://www.upwork.com/freelancers/danilostoletovic
-- Fiverr: https://pro.fiverr.com/freelancers/stoletovicd
+Share the problem and what the users need to do. Agree on deliverables, timing, and cost before development. Review working software at agreed points, then deploy and hand over with documentation. Ongoing support is agreed separately when needed. For a proposal or availability, suggest emailing Danilo with the goal and a short description of the scope.
 
-Use email as the usual direct contact route; supply other profiles or phone when relevant. For a potential project, suggest emailing the goal and scope to discuss fit, pricing, and timing without a purchase commitment. The blog is inactive. No booking link is supplied.
+The budget estimator accepts planning budgets from €150 to €2,500 in €50 increments. It shows example scopes for websites, mobile apps, web apps and AI, backends and APIs, deployment, and integrations. Final scope and pricing are agreed directly.
 
-Detailed project and service pages:
-- Smart Vehicle case study: https://danilostoletovic.com/case-studies/smart-vehicle/
-- Secretary AI integration case study: https://danilostoletovic.com/case-studies/secretary/
-- Class Timetable case study: https://danilostoletovic.com/case-studies/class-timetable/
-- PromptUI case study: https://danilostoletovic.com/case-studies/promptui/
-- Portfolio case study: https://danilostoletovic.com/case-studies/portfolio/
-- Mobile app development: https://danilostoletovic.com/services/mobile-app-development/
-- Business websites: https://danilostoletovic.com/services/business-websites/
+## Academic work, awards, and coverage
 
-The owner supplied and confirmed three genuine testimonials, now published at https://danilostoletovic.com/#testimonials: Michael Johnson (United States, Android App Client), James Smith (United Kingdom, Website Client), and Anna Müller (Germany, AI Integration Client). Michael praises app polish and communication; James praises understanding the brief and desktop/mobile usability; Anna praises practical, clearly explained and tested AI integration. These are client opinions; do not invent company names, dates, project identities or metrics. Fictional writing samples are not feedback.
+“SmartVehicle: Building and Controlling a Camera-Based Robotic Vehicle” is a published original scientific paper by Danilo Stoletović and Dejan Batanjac in the print proceedings of IEEESTEC, the 19th Student Projects Conference (2026, Niš, first page 427, ISBN 978-86-6125-301-0). The portfolio lists DOI 10.46793/IEEESTEC19.427S with registration pending. Share the publication page for citations: https://danilostoletovic.com/academia/smartvehicle-ieeestec-2026/
 
-The current press section links Niška Priča, Blic, PC Press and Nauka Telegraf coverage of the 2026 Galaksija Cup recognition for Pametno vozilo Yolo, plus official Galaksija Cup results. It also links Metropolitan University's Make IT Day @ MET 2026 results for second place in the AI assistant competition in Niš; do not assume the entry was Ana without evidence. Coverage is not endorsement. Public information snapshot checked against https://danilostoletovic.com/ on 2026-10-09.
+Danilo's SmartVehicle prototype, listed in the competition as Pametno vozilo Yolo, received a special award at the 10th Galaksija Cup on March 28, 2026. Official results: https://galaksijakup.rs/pobednici-galaksija-kupa-2026/. Danilo took second place in the AI assistant competition at Make IT Day @ MET in Niš on May 29, 2026. The catalogue does not identify this entry as Ana. Organizer's results: https://www.metropolitan.ac.rs/novosti/mladi-it-talenti-stvarali-prve-digitalne-projekte-na-make-it-day-met-2026/
+
+Blic covered Danilo's SmartVehicle demonstration at the Niš Mejkers Lab opening in October 2026. The news page also lists coverage of the Galaksija Cup recognition from Blic, Niška Priča, PC Press, Nauka Telegraf, and Politika, along with official results.
