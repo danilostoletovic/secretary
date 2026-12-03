@@ -6,6 +6,10 @@ Education listed on the portfolio: electrical and computer science studies at ET
 
 Skills listed on the CV: Kotlin, Jetpack Compose, Flutter, Dart, C#, .NET, TypeScript, Astro, React, Node.js, Python, APIs, Linux, Docker, Cloudflare, GitHub Actions, and Rust.
 
+## English proficiency
+
+Danilo Stoletović achieved CEFR C1 (Advanced) on the EnglishScore Core Skills test, with an overall score of 562. His section scores were Grammar 536, Vocabulary 552, Reading 558, and Listening 599. The certificate is valid from December 1, 2026. Verify it at https://www.englishscore.com/verify/ using code `564ffe0bf68a`.
+
 ## Contact and portfolio navigation
 
 - Email: mailto:danilo@danilostoletovic.com
